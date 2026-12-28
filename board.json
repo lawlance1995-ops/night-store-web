@@ -1,8 +1,28 @@
 {
-  "updated": "2026-12-27 05:53 +08",
-  "summary": "卡点 7 · 额度告急 1 · 进行中 1",
-  "status": ["总管 验收整合", "总经理 统筹审计", "Adam 暂停派单", "Antigravity 卡登录"],
-  "quota": ["总管 100% 重置12-28", "Adam 0% 重置01-02", "AI Pro 双组可用", "Deepgram key待建"],
-  "tasks": ["批78 已合并同步PC", "064 题材锁定A", "玩法 等F5", "场景 等付费批准"],
-  "blockers": ["未解 7", "Antigravity未登录", "Adam等12-28决策", "ComfyUI已关"]
+  "blockers": [
+    "zh合入待M3回",
+    "Helium QC待回",
+    "Claude周额度低",
+    "Shopee电脑关停"
+  ],
+  "quota": [
+    "M1 已重置12-28",
+    "Gemini周剩42%",
+    "Claude周剩9%",
+    "M2重置01-02"
+  ],
+  "status": [
+    "M1总管 管M2/M3",
+    "M2 Phase2 faf1b91",
+    "M3 UI zh补2键",
+    "总经理已降职M3"
+  ],
+  "summary": "Gate1绿 · G2待zh · 总68%",
+  "tasks": [
+    "G1 exe 175.1MB绿",
+    "G2 baabab9编译0错",
+    "Tier v2 MSAA4",
+    "zh 83+2键"
+  ],
+  "updated": "2026-12-28 10:57 +08"
 }
